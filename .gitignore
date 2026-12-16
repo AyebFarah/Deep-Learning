@@ -1,0 +1,8 @@
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+*.h5
+*.weights.h5
+.DS_Store
